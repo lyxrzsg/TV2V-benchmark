@@ -1,0 +1,132 @@
+{
+  "weights": [
+    -4,
+    -2,
+    0,
+    2,
+    4
+  ],
+  "files": [
+    "s-4",
+    "s-2",
+    "s+0",
+    "s+2",
+    "s+4"
+  ],
+  "clip": "openai/clip-vit-base-patch32",
+  "clip_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "groups": {
+    "person": {
+      "target": "older apparent age",
+      "kind": "static",
+      "positive": [
+        "A close-up of an older man wearing glasses.",
+        "A man with visibly aged facial features.",
+        "A man with gray in his beard and signs of aging."
+      ],
+      "negative": [
+        "A close-up of a younger adult man wearing glasses.",
+        "A man with youthful facial features.",
+        "A man with dark facial hair and smooth youthful skin."
+      ]
+    },
+    "flower": {
+      "target": "redder orchid petals",
+      "kind": "static",
+      "positive": [
+        "An orchid with red petals.",
+        "A flowering orchid with crimson petals.",
+        "Rich reddish orchid blossoms."
+      ],
+      "negative": [
+        "An orchid with white petals.",
+        "A flowering orchid with pale petals.",
+        "Cool white orchid blossoms."
+      ]
+    },
+    "mammal": {
+      "target": "larger dog body size",
+      "kind": "static",
+      "positive": [
+        "A large dog sitting in the snow.",
+        "A broad heavy-built dog.",
+        "A dog with a thick neck and broad chest."
+      ],
+      "negative": [
+        "A small dog sitting in the snow.",
+        "A narrow lightly built dog.",
+        "A dog with a thin neck and narrow chest."
+      ]
+    },
+    "bird": {
+      "target": "more wooden material",
+      "kind": "static",
+      "positive": [
+        "A wooden duck floating on a pond.",
+        "A carved mallard with visible wood grain.",
+        "A duck-shaped wooden decoy on the water."
+      ],
+      "negative": [
+        "A live duck floating on a pond.",
+        "A living mallard with visible feathers.",
+        "A real feathered duck on the water."
+      ]
+    },
+    "car": {
+      "target": "more expensive styling",
+      "kind": "static",
+      "positive": [
+        "An expensive red sports car driving on a road.",
+        "A luxury red sports car with premium details.",
+        "An exclusive high-end red supercar."
+      ],
+      "negative": [
+        "An inexpensive red sports car driving on a road.",
+        "A basic red sports car with plain trim.",
+        "An affordable entry-level red sports coupe."
+      ]
+    },
+    "weather": {
+      "target": "lighting toward dusk",
+      "kind": "static",
+      "positive": [
+        "A garden and manor at dusk.",
+        "An estate under a twilight sky.",
+        "A lawn and historic house in warm fading evening light."
+      ],
+      "negative": [
+        "A garden and manor in daytime.",
+        "An estate under a midday sky.",
+        "A lawn and historic house in clear bright daylight."
+      ]
+    },
+    "fire": {
+      "target": "brighter firelight",
+      "kind": "static",
+      "positive": [
+        "A bright campfire emitting intense light at night.",
+        "A campfire with luminous bright flames.",
+        "A fire with a strong luminous glow."
+      ],
+      "negative": [
+        "A dim campfire emitting faint light at night.",
+        "A campfire with faint low-light flames.",
+        "A fire with a subdued faint glow."
+      ]
+    },
+    "waves": {
+      "target": "faster wave crest propagation",
+      "kind": "dynamic",
+      "positive": [
+        "Ocean wave crests move rapidly toward a rocky shore.",
+        "Fast-traveling waves roll toward coastal rocks.",
+        "The wave fronts propagate quickly along the water toward the shore."
+      ],
+      "negative": [
+        "Ocean wave crests move slowly toward a rocky shore.",
+        "Slow-traveling waves roll toward coastal rocks.",
+        "The wave fronts propagate slowly along the water toward the shore."
+      ]
+    }
+  }
+}

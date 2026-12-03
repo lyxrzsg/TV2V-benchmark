@@ -1,0 +1,266 @@
+{
+  "archive": "tv2v-priority-originals.zip",
+  "sha256": "2ded4904bd833d233f5a6a5651562bd0ee6304a3407dd27b4bbe392416711e35",
+  "videos": [
+    {
+      "path": "兽类（优先）/F0078_0078_A_cat.mp4",
+      "bytes": 2246216,
+      "sha256": "1cb7f5e82cdd5c272718cd77cb83c938f9b7d05c66b991466504daeae7c8e465"
+    },
+    {
+      "path": "兽类（优先）/F0081_0081_A_horse.mp4",
+      "bytes": 3517529,
+      "sha256": "6d940de905e833cf7b0dd92b6543e58017d6e3d675d96b144eafb431a31531ca"
+    },
+    {
+      "path": "兽类（优先）/F0089_0089_A_dog.mp4",
+      "bytes": 4894018,
+      "sha256": "aec594b5b90bf1d5cc640cf5def342a766768313a0d2e0e1dbff6326d4c1b9ab"
+    },
+    {
+      "path": "兽类（优先）/S0047_short_0047.mp4",
+      "bytes": 14414214,
+      "sha256": "2f6ad76d1add42e21eef54e33328eb30406d4319cf0a57f6ff13f6794c5b2204"
+    },
+    {
+      "path": "兽类（优先）/S0137_short_0137.mp4",
+      "bytes": 16121577,
+      "sha256": "424d0ce200fd1d7310e90b1e666f2365c5b85bb336af97b8fb681f518b43fd48"
+    },
+    {
+      "path": "兽类（优先）/V0049_0049.mp4",
+      "bytes": 3900882,
+      "sha256": "32c3c0d513731eb6ba0158bf477640feb967a5b93ae2fefbb65b3c6909d2ac8c"
+    },
+    {
+      "path": "兽类（优先）/动物_E1119_灰色小兔.mp4",
+      "bytes": 2400388,
+      "sha256": "8232da590377474e8edf3b4efd746dffd39042599e3253e0a905274b58e9a734"
+    },
+    {
+      "path": "兽类（优先）/动物_E469_食竹的大熊猫.mp4",
+      "bytes": 979799,
+      "sha256": "3e2ed8352989eed418b1e3575e6a6722eeed332112bbeacab7a97f4a3aa85a5b"
+    },
+    {
+      "path": "兽类（优先）/动物_E482_进食的白兔.mp4",
+      "bytes": 770337,
+      "sha256": "e727c6321f1a920e7cd46ce3907b01894a29c6ffd14a7896935afb62162a3056"
+    },
+    {
+      "path": "天气（优先）/1.mp4",
+      "bytes": 2150855,
+      "sha256": "ef55673b441941b64b458a7fd8fdbda7f668f6752082988d3b80ea6681b7d555"
+    },
+    {
+      "path": "天气（优先）/2.mp4",
+      "bytes": 2773064,
+      "sha256": "5357e3da1f0bb2d56c76827948067af30ae12c56e3a92940cf4b810065d833d1"
+    },
+    {
+      "path": "天气（优先）/3.mp4",
+      "bytes": 9171817,
+      "sha256": "c7f6e59c581f9721300aba58c46a4abbcadf03d17e0a28a35d303ee973f03fa8"
+    },
+    {
+      "path": "天气（优先）/4.mp4",
+      "bytes": 6999807,
+      "sha256": "902c83dfb80ab3b6ec04b70c4c37044f6b684d912b4080e979eb516ca7137be3"
+    },
+    {
+      "path": "天气（优先）/5.mp4",
+      "bytes": 8451113,
+      "sha256": "01d743b139d1868a342526191e4fb635df84d835b70ef3bdb0268636df38fcc3"
+    },
+    {
+      "path": "成年人物（优先）/C01_01_ive_short_0326.mp4",
+      "bytes": 258307,
+      "sha256": "c5fd09f571bae4a5024ae4cbe90e523682dfdac0365d04cc3eefd9136e785cc4"
+    },
+    {
+      "path": "成年人物（优先）/C01_04_ive_short_0335.mp4",
+      "bytes": 413755,
+      "sha256": "7df455274df94d7ad3e7d5ebe6528b3c306c89b1c86f3e55a0ca16d95519d76b"
+    },
+    {
+      "path": "成年人物（优先）/C02_01_ive_short_0309.mp4",
+      "bytes": 198124,
+      "sha256": "3a966fc6606a7e0b81c214b616e58616836b3b525c0fc048681d86f85344f6bd"
+    },
+    {
+      "path": "成年人物（优先）/C02_02_ive_short_0085.mp4",
+      "bytes": 6281638,
+      "sha256": "6aa6efcc486a1d0c3af5d416c5c0ec658f4e17bdf619c3cbdb3ea67ae4f014ac"
+    },
+    {
+      "path": "成年人物（优先）/人物_E203_戴眼镜的胡须男性.mp4",
+      "bytes": 20418565,
+      "sha256": "917af2c1ff7c225fbb1717f41a1d55c2673ae23fcb60291a94ed96fc831c4dde"
+    },
+    {
+      "path": "成年人物（优先）/人物_E606_树荫下的长发女性.mp4",
+      "bytes": 9176438,
+      "sha256": "daa4468a7698a8c5901bdd919bafc9c707e1e9d58fd248c1f40a0107ce1d1287"
+    },
+    {
+      "path": "柴火火焰（优先）/MX_1243_户外柴火.mp4",
+      "bytes": 4362271,
+      "sha256": "fa7a6c6897fb3860c053d7935fe0a577e7ea6892639b556b3b4f88be5d8ce672"
+    },
+    {
+      "path": "柴火火焰（优先）/MX_2707_壁炉正面.mp4",
+      "bytes": 4308481,
+      "sha256": "2753f65d28c8d4bc6639c8ac5d3f7950034578e4f1589771acb51e4e496fd6bc"
+    },
+    {
+      "path": "柴火火焰（优先）/MX_3444_火舌横屏特写.mp4",
+      "bytes": 3853751,
+      "sha256": "3d6e10ad9e2bc425ca2850be9c34141658895806eeacc744fa5d5200b7b86306"
+    },
+    {
+      "path": "柴火火焰（优先）/MX_3457_火舌竖屏特写.mp4",
+      "bytes": 4281363,
+      "sha256": "3b7389233e6036cfe055ebbffe544a1c51b5d8d22c11f075265826d00d7fc0ef"
+    },
+    {
+      "path": "柴火火焰（优先）/MX_51633_夜间篝火.mp4",
+      "bytes": 2886297,
+      "sha256": "6bd723564adb96170638a0145b67067957761b83efb2e49efea97b203ccd2b77"
+    },
+    {
+      "path": "柴火火焰（优先）/S0051_short_0051.mp4",
+      "bytes": 87533460,
+      "sha256": "774e107489b2a35aa62a04bbcbe2743ce05eaf52cbf9d528cf644801c8acfe2b"
+    },
+    {
+      "path": "水面波浪（优先）/L0009_long_0009.mp4",
+      "bytes": 66379089,
+      "sha256": "d0d8067e3e383b9978d0c7f9e17824830608e75bafab10ff9e71171663b3e1fb"
+    },
+    {
+      "path": "水面波浪（优先）/L0010_long_0010.mp4",
+      "bytes": 105107072,
+      "sha256": "009b3ea6f1ec491841fc9496c2aebacf98f5e1759432b4043c85cf924376ae3e"
+    },
+    {
+      "path": "水面波浪（优先）/L0043_long_0043.mp4",
+      "bytes": 41290918,
+      "sha256": "1520cafe59d10dd046570c156fd6dd004425ebbc74c7cf0ce7406ca0c078d3f0"
+    },
+    {
+      "path": "水面波浪（优先）/S0015_short_0015.mp4",
+      "bytes": 22768231,
+      "sha256": "b0a7c0ddf9da64005477013aec88c37415f3c631ea872dddb574e908bf3716e7"
+    },
+    {
+      "path": "水面波浪（优先）/S0074_short_0074.mp4",
+      "bytes": 14605573,
+      "sha256": "0412744e06ace9866b20964810a6e3bc79bd8da84070f1ab6b6ad07e011af5ab"
+    },
+    {
+      "path": "水面波浪（优先）/S0227_short_0227.mp4",
+      "bytes": 10310894,
+      "sha256": "7027149221ca1e8a504a14422d63504787f04f8e3e1c2f4082971362d0905138"
+    },
+    {
+      "path": "水面波浪（优先）/V0180_0180.mp4",
+      "bytes": 3653791,
+      "sha256": "a2697364cbc2abcdac910fe841dbdb90d1a2f731dc820aed59383c2a7b1162f9"
+    },
+    {
+      "path": "汽车（优先）/F0004_0004_car-roundabout.mp4",
+      "bytes": 882644,
+      "sha256": "c42c059e6401c83663defa0ef1be6b9e714adc35965995fdfade41d7d91afbe1"
+    },
+    {
+      "path": "汽车（优先）/F0015_0015_car-shadow.mp4",
+      "bytes": 385753,
+      "sha256": "5f74b903deb4aa0d6b0f8a7a964f39284a37b90ea8ff7b2a865d9381da6c4356"
+    },
+    {
+      "path": "汽车（优先）/F0030_0030_rallye.mp4",
+      "bytes": 605138,
+      "sha256": "cb9b3dc5921a28958191c9475bb865e32db449e2c06f339ee3b25f14f43577f0"
+    },
+    {
+      "path": "汽车（优先）/F0059_0059_drift-straight.mp4",
+      "bytes": 737239,
+      "sha256": "05b48fee8dddeea097d4306d01a2553e983dcf8d9df7a03d24744667973f0363"
+    },
+    {
+      "path": "汽车（优先）/F0069_0069_car-turn.mp4",
+      "bytes": 836499,
+      "sha256": "6d35efae5e769bd8e249f8f865ec2d638e8ad3430b5c7503008e26411d99a1eb"
+    },
+    {
+      "path": "汽车（优先）/F0086_0086_A_red_sports_car.mp4",
+      "bytes": 4852938,
+      "sha256": "86ec1e3fa42103c82fb4d1c6d65db5d8c75aed69c0f1ec50d81fc83c11e8d8f9"
+    },
+    {
+      "path": "汽车（优先）/F0096_0096_A_car.mp4",
+      "bytes": 5732014,
+      "sha256": "5605c30816f1751c2dc974c9b141c9a644a9ca2e9a67e429106a3b99d7374920"
+    },
+    {
+      "path": "汽车（优先）/S0022_short_0022.mp4",
+      "bytes": 15227181,
+      "sha256": "ab9ff3cdbaa686a1f249c57774a804aa67bb476fc50d320ffb65ca6c696f4ade"
+    },
+    {
+      "path": "禽类（优先）/F0046_0046_blackswan.mp4",
+      "bytes": 763050,
+      "sha256": "d1bacc588e30744464b332ce8b3e8e60ccd28ab61cb70bfb23b067cf5404f297"
+    },
+    {
+      "path": "禽类（优先）/F0071_0071_mallard-water.mp4",
+      "bytes": 2620436,
+      "sha256": "e4a282a38fd3725a92ffb1b9a90b9020b2b083fbdf1709c7edd9c7b61e19cbf2"
+    },
+    {
+      "path": "禽类（优先）/F0095_0095_A_crow.mp4",
+      "bytes": 3969197,
+      "sha256": "e17c8c141e423b5119ed310446f2ef82963b7a0f38200c0c4eb6242dba07581d"
+    },
+    {
+      "path": "禽类（优先）/L0046_long_0046.mp4",
+      "bytes": 26996977,
+      "sha256": "e9a37cb73f34cb80510cb9837e018568f036ba1b1870c5ab906c40217210d7b8"
+    },
+    {
+      "path": "禽类（优先）/S0025_short_0025.mp4",
+      "bytes": 2931007,
+      "sha256": "c2ccb5351be5c718b95cfb09014e67a9df000cdd77b4f153a94246290a18779e"
+    },
+    {
+      "path": "禽类（优先）/S0039_short_0039.mp4",
+      "bytes": 22849608,
+      "sha256": "0fbf299f34dd7c394e53f564b7fb7e65da37bd172426233af14fdab2e1755d18"
+    },
+    {
+      "path": "花朵（优先）/L0004_long_0004.mp4",
+      "bytes": 43995625,
+      "sha256": "2bb53b2b5c60df3ec8cd55a42afd9b53cdb365fa5f43d2af3b08e3afb7e3267e"
+    },
+    {
+      "path": "花朵（优先）/V0108_0108.mp4",
+      "bytes": 2545062,
+      "sha256": "a3a83e2c99dfaf73519ce6385ed68a3c2e37f45a8c72d721bc51028950f6caf0"
+    },
+    {
+      "path": "花朵（优先）/V0123_0123.mp4",
+      "bytes": 14012161,
+      "sha256": "5ea1cf5c175b6c86655aec2478f27dfd733a048d4d3f57a3a16da2f0f384636c"
+    },
+    {
+      "path": "花朵（优先）/V0251_0251.mp4",
+      "bytes": 3243165,
+      "sha256": "3051389a4c3b599196e4e456907f9aa874bcf226a3257bc272daeea0c71ceb4f"
+    },
+    {
+      "path": "花朵（优先）/V0253_0253.mp4",
+      "bytes": 2515413,
+      "sha256": "111b32798ac07a9028afa70cdc590bccff66bdfd34883b345882f536a3fe249d"
+    }
+  ]
+}

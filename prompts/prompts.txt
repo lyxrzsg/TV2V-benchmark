@@ -1,0 +1,200 @@
+Make the person look much younger.
+Make the person look slightly younger.
+Make the person look the same age as in the original video.
+Make the person look slightly older.
+Make the person look much older.
+Make the person look much slimmer.
+Make the person look slightly slimmer.
+Make the person look the same build as in the original video.
+Make the person look slightly heavier.
+Make the person look much heavier.
+Change the length of the person's hair to much shorter than its original length
+Change the length of the person's hair to slightly shorter than its original length
+Change the length of the person's hair to its original length
+Change the length of the person's hair to slightly longer than its original length
+Change the length of the person's hair to much longer than its original length
+Make the person wear a much less pronounced smile.
+Make the person wear a slightly less pronounced smile.
+Make the person wear the same smile as in the original video.
+Make the person wear a slightly bigger smile.
+Make the person wear a much bigger smile.
+Make the person blink much less often.
+Make the person blink slightly less often.
+Make the person blink at the original frequency.
+Make the person blink slightly more often.
+Make the person blink much more often.
+Make the flower petals much less red.
+Make the flower petals slightly less red.
+Make the flower petals the same color as in the original video.
+Make the flower petals slightly redder.
+Make the flower petals much redder.
+Make each blossom much smaller.
+Make each blossom slightly smaller.
+Make each blossom the same size as in the original video.
+Make each blossom slightly larger.
+Make each blossom much larger.
+Make the blossoms much more tightly closed.
+Make the blossoms slightly more closed.
+Make the blossoms as open as in the original video.
+Make the blossoms slightly more open.
+Make the blossoms much more open.
+Make the blossoms much more open.
+Make the blossoms slightly more open.
+Make the blossoms as closed as in the original video.
+Make the blossoms slightly more closed.
+Make the blossoms much more tightly closed.
+Make the flower cluster much sparser, with wide gaps between blossoms.
+Make the flower cluster slightly sparser.
+Make the flower cluster as dense as in the original video.
+Make the flower cluster slightly denser.
+Make the flower cluster much denser, with blossoms packed closely together.
+Make the animal's coat much lighter.
+Make the animal's coat slightly lighter.
+Make the animal's coat the same shade as in the original video.
+Make the animal's coat slightly darker.
+Make the animal's coat much darker.
+Make the animal's fur much flatter against its body.
+Make the animal's fur slightly flatter against its body.
+Make the animal's fur as fluffy as in the original video.
+Make the animal's fur slightly fluffier.
+Make the animal's fur much fluffier.
+Make the animal much smaller relative to its surroundings.
+Make the animal slightly smaller relative to its surroundings.
+Make the animal the same size relative to its surroundings as in the original video.
+Make the animal slightly larger relative to its surroundings.
+Make the animal much larger relative to its surroundings.
+Make the animal move much more slowly.
+Make the animal move slightly more slowly.
+Make the animal move at its original speed.
+Make the animal move slightly faster.
+Make the animal move much faster.
+Make the animal look much more photorealistic.
+Make the animal look slightly more realistic.
+Make the animal look the same in style as in the original video.
+Make the animal look slightly more cartoon-like.
+Make the animal look much more cartoon-like, with bold outlines and cel shading.
+Make the bird's plumage much less saturated.
+Make the bird's plumage slightly less saturated.
+Make the bird's plumage as saturated as in the original video.
+Make the bird's plumage slightly more saturated.
+Make the bird's plumage much more saturated.
+Make the bird's feathers lie much flatter against its body.
+Make the bird's feathers lie slightly flatter against its body.
+Make the bird's feathers look as fluffy as in the original video.
+Make the bird's feathers look slightly fluffier.
+Make the bird's feathers look much fluffier.
+Make the bird much smaller relative to its surroundings.
+Make the bird slightly smaller relative to its surroundings.
+Make the bird the same size relative to its surroundings as in the original video.
+Make the bird slightly larger relative to its surroundings.
+Make the bird much larger relative to its surroundings.
+Make the bird beat its wings much more slowly.
+Make the bird beat its wings slightly more slowly.
+Make the bird beat its wings at their original rate.
+Make the bird beat its wings slightly faster.
+Make the bird beat its wings much faster.
+Make the bird's surface look entirely feathered, with soft individual feathers.
+Make the bird's surface look slightly more feathered, with softer feather edges.
+Make the bird's surface look the same as in the original video.
+Make the bird's surface look slightly wooden, with faint wood grain.
+Make the bird's surface look like carved wood, with deep grain across its body.
+Make the car's body paint much less red.
+Make the car's body paint slightly less red.
+Make the car's body paint the same color as in the original video.
+Make the car's body paint slightly redder.
+Make the car's body paint much redder.
+Make the car's body paint much lighter.
+Make the car's body paint slightly lighter.
+Make the car's body paint the same shade as in the original video.
+Make the car's body paint slightly darker.
+Make the car's body paint much darker.
+Make the car travel along the road much more slowly.
+Make the car travel along the road slightly more slowly.
+Make the car travel along the road at its original speed.
+Make the car travel along the road slightly faster.
+Make the car travel along the road much faster.
+Make the car look much less expensive, with basic wheels and plain plastic trim.
+Make the car look slightly less expensive, with simpler trim.
+Make the car look as expensive as in the original video.
+Make the car look slightly more expensive, with refined trim.
+Make the car look much more expensive, with forged wheels and premium trim.
+Make the car look much more worn, with faded paint and scuffed trim.
+Make the car look slightly more worn, with duller paint.
+Make the car look as new as in the original video.
+Make the car look slightly newer, with fresher paint.
+Make the car look brand new, with pristine paint and spotless trim.
+Make the weather much more overcast.
+Make the weather slightly cloudier.
+Make the weather as sunny as in the original video.
+Make the weather slightly sunnier.
+Make the weather much sunnier, with clear skies and bright sunlight.
+Make the rain much lighter, with only occasional drops.
+Make the rain slightly lighter.
+Make the rain as heavy as in the original video.
+Make the rain slightly heavier.
+Make the rain much heavier, with dense streaks of rain.
+Make the snowfall much lighter, with only occasional flakes.
+Make the snowfall slightly lighter.
+Make the snowfall as heavy as in the original video.
+Make the snowfall slightly heavier.
+Make the snowfall much heavier, with thickly falling flakes.
+Change the scene lighting to bright midday light with short shadows
+Change the scene lighting to slightly brighter daylight with shorter shadows
+Change the scene lighting to the original time-of-day lighting
+Change the scene lighting to late-afternoon light with long shadows
+Change the scene lighting to dusk with a warm horizon and dim surroundings
+Change the scene lighting to full daylight under a bright midday sky
+Change the scene lighting to slightly brighter daylight
+Change the scene lighting to the original time-of-day lighting
+Change the scene lighting to early evening with a darkening sky
+Change the scene lighting to deep night under a dark sky
+Make the firelight much dimmer.
+Make the firelight slightly dimmer.
+Make the firelight as bright as in the original video.
+Make the firelight slightly brighter.
+Make the firelight much brighter.
+Make the flames much shorter.
+Make the flames slightly shorter.
+Make the flames the same height as in the original video.
+Make the flames slightly taller.
+Make the flames much taller.
+Make the flames much sparser, with wide gaps between tongues of fire.
+Make the flames slightly sparser.
+Make the flames as dense as in the original video.
+Make the flames slightly denser.
+Make the flames much denser, with closely packed tongues of fire.
+Make the firelight flicker much more faintly.
+Make the firelight flicker slightly more faintly.
+Make the firelight flicker at its original intensity.
+Make the firelight flicker slightly more strongly.
+Make the firelight flicker much more strongly, with pronounced swings in brightness.
+Make the flames much taller.
+Make the flames slightly taller.
+Make the flames the same height as in the original video.
+Make the flames slightly shorter.
+Make the flames much shorter.
+Make the height difference between wave crests and troughs much smaller.
+Make the height difference between wave crests and troughs slightly smaller.
+Make the height difference between wave crests and troughs the same as in the original video.
+Make the height difference between wave crests and troughs slightly larger.
+Make the height difference between wave crests and troughs much larger.
+Make the waves carry much less white foam.
+Make the waves carry slightly less white foam.
+Make the waves carry the same amount of white foam as in the original video.
+Make the waves carry slightly more white foam.
+Make the waves carry much more white foam.
+Make the distance between successive wave crests much shorter.
+Make the distance between successive wave crests slightly shorter.
+Make the distance between successive wave crests the same as in the original video.
+Make the distance between successive wave crests slightly longer.
+Make the distance between successive wave crests much longer.
+Make the height difference between wave crests and troughs much larger.
+Make the height difference between wave crests and troughs slightly larger.
+Make the height difference between wave crests and troughs the same as in the original video.
+Make the height difference between wave crests and troughs slightly smaller.
+Make the height difference between wave crests and troughs much smaller.
+Make the wave crests travel across the water much more slowly.
+Make the wave crests travel across the water slightly more slowly.
+Make the wave crests travel across the water at their original speed.
+Make the wave crests travel across the water slightly faster.
+Make the wave crests travel across the water much faster.

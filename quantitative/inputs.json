@@ -1,0 +1,92 @@
+{
+  "groups": {
+    "person": {
+      "frames": 37,
+      "hashes": {
+        "source": "0c9512f8ab72e3b28e4e1143c2f6c66a3eab479b2e83d6c739915c9717db3af3",
+        "s-4": "0c99c095986c65d4d9da8ee0e896aa531212eb4de899ad6069d40892da1ad14c",
+        "s-2": "1fd1ac12aff07b797aa2cbaa5f070bdff0239c67f7dc3aa848b401ab598b295f",
+        "s+0": "45f21b905d239b37d116ee7023cc90f1d4df3893fcf6625787366f7714806956",
+        "s+2": "1064e732cf885ea2ca015e66c948374d51d84e3c203b1b67eb4fad008ccfb6cd",
+        "s+4": "5fffd57f075ac9ffcd0d0d12fea519a587f8870f33afcac86fd0323d472969e3"
+      }
+    },
+    "flower": {
+      "frames": 41,
+      "hashes": {
+        "source": "cf6e3766db0a0b65344d53c00b208d8ac70408bd04d0a73f118aea865982bb75",
+        "s-4": "377212c5c3c25759e6adc0b3dd554e64be3db17e1b818801780945a0998a400c",
+        "s-2": "692f0c5708360565fb29b6f7093d8a58b05c8bf8a0da67440d2c97d7427ab060",
+        "s+0": "f9dbb102795eb8c963ea6624227cb0b05624c162859b50d2f51f5c62b458b676",
+        "s+2": "da100cda19cfb0f9d3036f2f9fcb5ced84f91b3cdf57fcb6a566690ceaf5f100",
+        "s+4": "21b572601983a2397bb2f1e9011b68bf5b701d6a710dbc3c0f12a9c3d8e1e0e7"
+      }
+    },
+    "mammal": {
+      "frames": 41,
+      "hashes": {
+        "source": "553531a86a66e42c254a65a6117c453376e7e358563a32f1b1e7216413d22fb7",
+        "s-4": "90551730dfaa053e0bd97cfc5046202c0efd89575ddfd950d4cdc547577381ac",
+        "s-2": "c7d328be7d41d8bea970f339376c3e112b40784b15684d44f51fc7c1dc9a23ff",
+        "s+0": "02b57d88da8468ba5d35651fcadb3a5737f239d1720bfd91a5a1ba68a6091163",
+        "s+2": "625c7ce6b88f8e114125a005ddc45194eac0fe3f25779f489eb5d4aa9e02e77f",
+        "s+4": "720596d0ead344bce2010814782a51cdfbd9d4788564b1931ebfbbc6e8546622"
+      }
+    },
+    "bird": {
+      "frames": 41,
+      "hashes": {
+        "source": "a33c136f254a4ca4024225de16f7e72b4b92eba97ce0d0e072bf8037cf4bdf57",
+        "s-4": "89157d6ced92eaddadf807efb0a1f1784126938df1b4fe1e4f053d969cde3288",
+        "s-2": "568afc576c5f3fb73ead6dcfdad4357f2b92cae9aef486929464b27c951afdbc",
+        "s+0": "1cf87ab9e49d4990070528d0ff1fa969df1c2e8a7a5ed7c4298b440ce1b63c9c",
+        "s+2": "af3c80390b1b0a3b8852a41b7010bbe23b4d799c51d5328ef0791ea4b4d818ff",
+        "s+4": "52aae30cc6b0b272afb4e7adf532f77b043278733027a5c53df8eadd1c6bf7c7"
+      }
+    },
+    "car": {
+      "frames": 41,
+      "hashes": {
+        "source": "fe81efa9187c940d5192370df621fb63c466159d0223f2d6176f0613f47f96cc",
+        "s-4": "b24df87e8ab3d2c5a4ea49fa151f678a326717e96f3ed149c94be2ef927167b7",
+        "s-2": "d4075972fd6d49f969e53ee0aaa6cfa5dcf48ae9099bacedc832e23c5486f273",
+        "s+0": "e0c25810062b04fec7b77fb21916b33b2eef8336061fd98299005c42f97af053",
+        "s+2": "1607294e325bcaf04d6c9b682246e3da5e833a93baab2272b74b21cd31059008",
+        "s+4": "c9312745bee49cc75094891173dc7e3ee2540e8ae285383567b80f85aeab71cd"
+      }
+    },
+    "weather": {
+      "frames": 41,
+      "hashes": {
+        "source": "1f0815a3ce551e43af95b4dca13c6ebbfdd5ca7b6722ba64c994cadeed6dceb4",
+        "s-4": "5ee3626ba16e8931b9b51006c26cd86d58753a2dfd3d29202fdcd5f66b9bb98f",
+        "s-2": "d9eeb756b613ab8a4f152d33e836e3826c17a0e82a97ff84cdbd25994a2e4795",
+        "s+0": "29f7d7229ac6d33992f0b4eaa623d9f6897814a109d67e9acceaeb80f16103a6",
+        "s+2": "505813fc7eb9afcb98e5983784615df6496c321bd7e739210291551c9d5ede9c",
+        "s+4": "c4ff0b7c6cd4d27a7ca9080186ccb0baf20abe28e34f2c2b4b845b744802f357"
+      }
+    },
+    "fire": {
+      "frames": 41,
+      "hashes": {
+        "source": "4c606ad63cffc64a04eae9b9cf10d1511aa02eed26bad9e63e7d77a3e2277459",
+        "s-4": "fbe23fce533546e8bc39c6235cfae62ee00d58dc2d84ecdcb45ea97cffbdf0de",
+        "s-2": "8dda6664831e6eee1533b49933fc166715255734fc52c12e15ee296b94cb0e42",
+        "s+0": "09f4dcf7ff076131e2cead1ef0cfd21de5a48b6153b876730b2698dac282e15f",
+        "s+2": "2a4dac02302b42e13bb1b2cfd291ef12e7f1dc74f146df9bc6000b9502f72a72",
+        "s+4": "0521b9ad8091ddfafc8fa7de55877430942eec3d3920ac57b4ae119eb096dd5c"
+      }
+    },
+    "waves": {
+      "frames": 41,
+      "hashes": {
+        "source": "a4c5b59c712075a6a14bc170ebe38ddcb7e832bf6ff17b926afd576af4ff4577",
+        "s-4": "d4ebe6291572e58ff344cb1b1da2e6c4bfd186c54601db07ea1f0c7da8d9907c",
+        "s-2": "b8dd8810a69790558f6b753ea06dfe6044926877017b14088861897dd810cf0f",
+        "s+0": "81ac0091223bb37358ffa8450000f5d2da504d064ac0acc73c5f3bb354a0cfc5",
+        "s+2": "07bffe8cb39eabec85e1b7f2f00d5da4c3cc5b49e8048323b099588360936cf6",
+        "s+4": "e134e06676fa25190d9ac81a2e03d880a71bb3d0fadb2cb5a0b8c8e664ecfb2a"
+      }
+    }
+  }
+}
