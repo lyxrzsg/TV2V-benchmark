@@ -11,7 +11,7 @@
 
 ## 数据与提示词
 
-- [优先源视频压缩包（Release v1）](https://github.com/lyxrzsg/TV2V-benchmark/releases/download/v1/tv2v-priority-originals.zip) 含 8 个概念目录、52 条原始 MP4。原文件名和目录名保留。[视频清单](data/manifest.json) 记录每条视频的字节数、SHA-256 以及压缩包的 SHA-256。
+- 本地源视频压缩包 `tv2v-priority-originals.zip` 含 8 个概念目录、52 条原始 MP4。原文件名和目录名保留。[视频清单](data/manifest.json) 记录每条视频的字节数、SHA-256 以及压缩包的 SHA-256。
 - [40 项属性的五档指令表](prompts/完整表.md) 含 200 条英文指令。[纯文本](prompts/prompts.txt) 每行一条，按表中属性顺序排列，每项从 −4 到 +4。
 
 ## 量化评测
@@ -23,7 +23,7 @@ pip install -r quantitative/requirements.txt
 python quantitative/evaluate.py --videos /path/to/experiment --viclip-dir /path/to/viclip-b --inputs quantitative/inputs.json --out results/quantitative
 ```
 
-输入目录按 person、flower、mammal、bird、car、weather、fire、waves 分组。每组放入 source.mp4、s-4.mp4、s-2.mp4、s+0.mp4、s+2.mp4、s+4.mp4。六条视频需按相同起点对齐，16 fps、832×480、帧数一致。随附的 inputs.json 记录已评分 Editto 实验六条视频各自的 SHA-256 和共同帧数。评测新输出时按相同结构提供该批次的清单。Release 中的原始素材用于选片，推理和评分使用另行准备的对齐片段与五档生成结果。
+输入目录按 person、flower、mammal、bird、car、weather、fire、waves 分组。每组放入 source.mp4、s-4.mp4、s-2.mp4、s+0.mp4、s+2.mp4、s+4.mp4。六条视频需按相同起点对齐，16 fps、832×480、帧数一致。随附的 inputs.json 记录已评分 Editto 实验六条视频各自的 SHA-256 和共同帧数。评测新输出时按相同结构提供该批次的清单。本地压缩包中的原始素材用于选片，推理和评分使用另行准备的对齐片段与五档生成结果。
 
 ```text
 experiment/
